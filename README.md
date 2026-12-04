@@ -54,3 +54,27 @@ maths-mirror-tutor/
 ├── pyproject.toml
 ├── .env.example
 └── .gitignore
+
+
+## 🎥 Project Demo Video
+
+Watch the complete demonstration of our AI Math Tutor:
+
+[▶️ Watch Project Demo](https://drive.google.com/file/d/1uDLezzicXVt1WOtlU6TlRpc-a_M-ltEC/view?usp=drive_link))
+
+## 📌 Project Description
+
+AI Math Tutor is an intelligent educational assistant designed to help students solve mathematical problems and understand their mistakes.
+
+### ✨ Key Features
+- Upload images of mathematical questions.
+- Analyze handwritten student solutions.
+- Identify the first incorrect mathematical step.
+- Provide hints to correct mistakes.
+- Guide students through step-by-step reasoning.
+
+### 🛠️ Technology Stack
+- Python
+- Streamlit
+- AI / OCR
+- Image Processing
